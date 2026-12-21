@@ -1,6 +1,6 @@
 {
   "format": "boutique-export/1",
-  "dateUTC": "2026-10-29T22:03:10.653850+00:00",
+  "dateUTC": "2026-12-21T07:29:08.603304+00:00",
   "brandSlug": "burozea",
   "name": "Burozéa",
   "branche": "entreprise/burozea",
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "404.html",
-      "sha256": "c9fa2004a36502c9eb8c5bcdd7b11ba45c114afea8cebc9fd0665fe4d04fcfe6",
-      "octets": 6293
+      "sha256": "1e45701b19c52c65be657d58027952453c0e04aefa6ed109525cb8d3d4a36607",
+      "octets": 6421
     },
     {
       "path": "app.js",
@@ -24,8 +24,8 @@
     },
     {
       "path": "avis.html",
-      "sha256": "5454b01920be9661a2a6321dc35dc55774832e0e00f0cb9df4da93f70c735bb7",
-      "octets": 8315
+      "sha256": "5bcb00050e389c1db7b4bb9f3439bcff0ff8c6a23f0b3477eef9c98ad9da5de6",
+      "octets": 9297
     },
     {
       "path": "brand.json",
@@ -34,8 +34,8 @@
     },
     {
       "path": "catalogue.html",
-      "sha256": "6593ae1a625d3d3ae15b54de97c884dd19dde23a4d874867d161c8f62d45907a",
-      "octets": 10224
+      "sha256": "569ffa5bcb79bc6473b2ef0e53bff27a0833104ec569c6672a8c0ab73fe2b1f5",
+      "octets": 12122
     },
     {
       "path": "catalogue.json",
@@ -44,33 +44,33 @@
     },
     {
       "path": "conditions.html",
-      "sha256": "3579ed11ab6b30904a5dab64279d5ec1936605c79036afc81f1b62239f38c91e",
-      "octets": 7166
+      "sha256": "c265389ac51cb689787dd99d0112ae9fd2cef3b5465b010206436565816825aa",
+      "octets": 8183
     },
     {
       "path": "confidentialite.html",
-      "sha256": "39c6871d3aabf7a9e9d0b485d023fb89885a8ac495d86946ea8bc83a30094c00",
-      "octets": 8432
+      "sha256": "07adbf1fab0089d302fa1c6b4131d892bdfa983a2a62f84ab621dfc81af5fb8c",
+      "octets": 9426
     },
     {
       "path": "contact.html",
-      "sha256": "38b91a872287188ebf1e16dd277454bc30aebe92e005df451ba90e58e5bdb54d",
-      "octets": 6750
+      "sha256": "f3f4e30f18dc487f1e62c585dff870fb4f1eb29c4caa48fa85f2fbafadc99ef8",
+      "octets": 7691
     },
     {
       "path": "guide.html",
-      "sha256": "e835cc276a40859f488949a056d94187ea72109aac763ead9b3a559a28e2fb11",
-      "octets": 6755
+      "sha256": "d4181b2aa7ebc944e0523641bf07d628e6fd42c57eb6be28f0f7333583472cd8",
+      "octets": 7865
     },
     {
       "path": "index.html",
-      "sha256": "9cb498cec853888867683ac31a8352135cb8993a2f47fdbd33a7f87a5ba511af",
-      "octets": 14810
+      "sha256": "7260136ec77766518adbcb4ca2fa26c50c93cc7525a6045f3cea5fa066023d1c",
+      "octets": 16109
     },
     {
       "path": "livraison.html",
-      "sha256": "51b21cfa2fb7ea183308fd8a6c64be55e33d7d95d0634d7c91ee0a40698b1151",
-      "octets": 6915
+      "sha256": "175cc60135df997268eafdab5b4f6830eafdaf6db25b0da5ff206f38ca5eb073",
+      "octets": 7991
     },
     {
       "path": "media/burozea-cj-1380028552015122432.jpg",
@@ -94,28 +94,28 @@
     },
     {
       "path": "mentions-legales.html",
-      "sha256": "391579940f3c190c8939eec29dbf8e345b02e4191615c4bf7724e955cb047588",
-      "octets": 7343
+      "sha256": "31584a020cc085384b50dd67c408a603c9aebd3be5108da4c3bcacb00eb58cea",
+      "octets": 8295
     },
     {
       "path": "produits/burozea-cj-1380028552015122432.html",
-      "sha256": "f27ae3d1258d67a8f7084108cf20eb3d01776f428232527298c7b6917740f2c4",
-      "octets": 7996
+      "sha256": "e1fe5e9355e2f5392421f1cbdbd8211300c88790fc444714a873255ef8429698",
+      "octets": 9537
     },
     {
       "path": "produits/burozea-cj-1646726512265547776.html",
-      "sha256": "9f14539f919947326bc60b3fa14aa4bff5f6ab5376a0be6ee2ed72d2b11bbf1d",
-      "octets": 7991
+      "sha256": "f2159f46eec6ed1f8ede5190abc24025d326f3a7928d2db7aa2d59c30adbfbd4",
+      "octets": 9566
     },
     {
       "path": "produits/burozea-cj-1703055389602238464.html",
-      "sha256": "7cb44058f6d4e6ccb81d0dce82dd7fbd6781b407c9b32de6b7118280200f251c",
-      "octets": 8014
+      "sha256": "886e62afda6324565489acac7f69f91a915aa8457e131ee9bed3cb4e47488e59",
+      "octets": 9651
     },
     {
       "path": "retours.html",
-      "sha256": "bcbd67a06ce6ca0bb1896ed6b8ab46368f869bbab795d36d27f5c96144b7b583",
-      "octets": 7131
+      "sha256": "7d68479d283681a139bb4839dbbd0798dad598c2f10821eca07304619b4b2e22",
+      "octets": 8131
     },
     {
       "path": "robots.txt",
@@ -124,8 +124,8 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "6f1449104e696d18c02d7cbcd9fa78782fbf0d8b8faf398ecacb1ae1d7e561b2",
-      "octets": 1039
+      "sha256": "11fdd48a3fbc1ff940b134d03e297a29a21031e9687d0290a65516e95ad31a5c",
+      "octets": 1458
     },
     {
       "path": "style.css",
