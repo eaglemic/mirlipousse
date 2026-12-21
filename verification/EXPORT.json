@@ -1,6 +1,6 @@
 {
   "format": "mirlipousse-export-statique/2",
-  "dateUTC": "2026-11-02T00:36:07.472875+00:00",
+  "dateUTC": "2026-12-21T07:29:39.293377+00:00",
   "succes": true,
   "origineCandidateNonReservee": "https://mirlipousse.onrender.com",
   "pagesHTML": 29,
@@ -77,7 +77,7 @@
     "illustrations/petits-batisseurs.svg": "4abaeea0fd8840f1b06e61471b27aec77a5180a828ead6b90a1333ec3b07f918",
     "illustrations/pochon-tresors.svg": "4ef96c0b9bc7abeb91f3a2fb7036d11e1290fb37397bebd9379f58c58b273a6d",
     "illustrations/sac-exploration.svg": "1683dafc1770b20f97001b227620009a4f9eb3449f348dd170d918f9423ced65",
-    "index.html": "584118d41ff2d2e022041795b3ebd2d60a4c457113badd7bbc7d5053371df0e0",
+    "index.html": "a5ea4658d7672bb6badfe7eedc872bb48bf91c4e17fb20bbec27c94828ef9e79",
     "informations-legales/index.html": "ab16db0dccd3db7937131fab0946e085dc1098e78598a6865bd168f713786dfe",
     "legal.css": "e3e289031dae78c2553ffc2db02c537170c372ef56725cab57a6278d4b363c86",
     "livraison-retours/index.html": "7d1c50d4291e11df5305ef25724f0bbec1bcd0eb24d587a3dd9e282158b6cdc8",
@@ -308,7 +308,7 @@
     "ouverture/index.html": "b6962da6fbb1b5b4c28042bc0ccaa336a7910316e441fced78270a3a45ea050d",
     "retractation/index.html": "ddde104be342269536619fe1a318160952c722bf1feecc8fc125adc95f949e03",
     "robots.txt": "aa608eaf067988adf9f0f8c64369e34e5e6afef865caf65c49c0c5d3a42dfc02",
-    "sitemap.xml": "f6841d31dbdb29ccdbc563ff072bea5153f22e4ad5a1713701995b8e783e1119",
+    "sitemap.xml": "b71a0cbe84c9d7fc0f7a159be24d6f2d58fbdbb77fb5372a38ce18de7fdcc7f0",
     "vinext-client-entry-manifest.json": "f1832dd91bb1978f91a84d32abec92367602727538b7c9711fb64bdceba4763f"
   },
   "limites": [
