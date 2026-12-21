@@ -1,6 +1,6 @@
 {
   "format": "boutique-export/1",
-  "dateUTC": "2026-11-02T00:36:07.472875+00:00",
+  "dateUTC": "2026-12-21T07:29:08.783534+00:00",
   "brandSlug": "mini-et-moi",
   "name": "Mini & Moi",
   "branche": "entreprise/mini-et-moi",
@@ -14,18 +14,18 @@
   "files": [
     {
       "path": "404.html",
-      "sha256": "27a416b93917c2f995f19947a2fef3c5a3ce0fd0165867ee33709b1ba4d8e655",
-      "octets": 23865
+      "sha256": "db5bb99b84e54b38f313fb9c36f922f48db6c33854135847a798a1b4448856f7",
+      "octets": 23940
     },
     {
       "path": "adultes.html",
-      "sha256": "a8f7df043269277be487d5b116473ec25059709b64b332fbc8f3ee21aa2eace4",
-      "octets": 24296
+      "sha256": "21e666c9dc953eaa68c10c15d287dddc66ef7101e94fed2eb8c52ee6fbfad166",
+      "octets": 25401
     },
     {
       "path": "ages.html",
-      "sha256": "4ab7ddcf9b5478fb1c2bc5541c2acf23a1b13461299cd38559cf94d58965b22e",
-      "octets": 24426
+      "sha256": "0e156f86d6dc3b790c824d7e41f280be77ab69c66c3495817810cc47d09cbf07",
+      "octets": 25475
     },
     {
       "path": "app.js",
@@ -34,8 +34,8 @@
     },
     {
       "path": "avis.html",
-      "sha256": "c6159cb761c548eafe078991eacb590d124c497d4bf6618b437e27067b0617bf",
-      "octets": 25897
+      "sha256": "3652e7964b340d1b6fb7f447fc214aceace0d5f485b7a8823ef65343f7548ae5",
+      "octets": 26820
     },
     {
       "path": "brand.json",
@@ -44,8 +44,8 @@
     },
     {
       "path": "catalogue.html",
-      "sha256": "d8d3cecbb71cc87d6d0740f125cd23def0534bbaa1a8e69f5c0750f19a9545f5",
-      "octets": 35031
+      "sha256": "ae33ed54779ee6f6c841f4dced5cd029a0e5664651e755e0b41b088cafd21cbe",
+      "octets": 37060
     },
     {
       "path": "catalogue.json",
@@ -54,48 +54,48 @@
     },
     {
       "path": "conditions.html",
-      "sha256": "2da4d544fa5d0a0562edb24b979f930ef3f114434617748ba944755407b0c726",
-      "octets": 24738
+      "sha256": "b04ed9a2abe9387d50c164c8cce4e963479c8aa268c016fa61fefe6e666f820c",
+      "octets": 25735
     },
     {
       "path": "confidentialite.html",
-      "sha256": "435f22476795d5f80e57409d1edb8c35d48680388e5008dc71ccbef81573d55e",
-      "octets": 26004
+      "sha256": "3989b82c55ca053d88f761a32ccd1ad57ee729c4e3edd0b943d770c5878c5783",
+      "octets": 26978
     },
     {
       "path": "contact.html",
-      "sha256": "f87b367e4b31eafc1243b89fcd989cb0353a2f3b7a205040cee7f701e7c6808d",
-      "octets": 24322
+      "sha256": "034d10c0bfe9cfe872a48320494a12a8f948b2f7722110f9826ba5bc933648a9",
+      "octets": 25228
     },
     {
       "path": "duos.html",
-      "sha256": "91d20ed15125123a959d330b2ca7d58fc7f76cda07b19c142f1a5673b42fdc7c",
-      "octets": 35027
+      "sha256": "68735ef6546b8b1f34759f99332b2600420297c846b95ceeede1f189ec555189",
+      "octets": 36114
     },
     {
       "path": "enfants.html",
-      "sha256": "a8f7df043269277be487d5b116473ec25059709b64b332fbc8f3ee21aa2eace4",
-      "octets": 24296
+      "sha256": "921537528f43a7467979f09df6d7e8fc29683142373ac27438e224d98f0e829c",
+      "octets": 25410
     },
     {
       "path": "familles.html",
-      "sha256": "28e7efc4a15cec5399458d0adb9ff651beef6e4634b83e7652f3e597f257e0e0",
-      "octets": 25141
+      "sha256": "cde4fcfe1d2f1389d6da236ced7219b7c9c3fabf82a2963544ba9190d6ad2877",
+      "octets": 26197
     },
     {
       "path": "guide.html",
-      "sha256": "2617f6e45e5cb1bd2ac32d9e855475584b14f69d8a82715fa769f1581ca06637",
-      "octets": 24478
+      "sha256": "42367b0a7a046aa70e779f4cea7aca0d310377c32ee280ab1b0ef6a24b2e659a",
+      "octets": 25553
     },
     {
       "path": "index.html",
-      "sha256": "f68aeb7a61ce5ebf640149bb2400f837f4b23c7687c7e9c64741d9b581a587fb",
-      "octets": 39052
+      "sha256": "5e73d1960ac1d0720df3b51377480a567bbd90456fc5806f689ec025eb7d2ae9",
+      "octets": 40218
     },
     {
       "path": "livraison.html",
-      "sha256": "dcc9a4e28342fed7776208178f09e48439079f42feffa06b85303e279a793c70",
-      "octets": 24487
+      "sha256": "f2c43765beb6f606255e48f4336e426a9604561142777c85ef68517275646199",
+      "octets": 25543
     },
     {
       "path": "media/embleme.svg",
@@ -124,8 +124,8 @@
     },
     {
       "path": "mentions-legales.html",
-      "sha256": "34d5ace78e17ec42110041502de4073fdac55ff3dede869f40de893faf68f6b3",
-      "octets": 24911
+      "sha256": "c4db55665ddcecc2cd2092aaad26e0cc104de7a77ea979853db930f7ae26b4c8",
+      "octets": 25843
     },
     {
       "path": "motifs/DESIGNS.json",
@@ -144,8 +144,8 @@
     },
     {
       "path": "motifs/index.html",
-      "sha256": "a2722c0642cdf2e0f71841ec9bfdc0a1b0d45f8c072d177527b47445f38af74a",
-      "octets": 31558
+      "sha256": "5dda187a8dda481b4fe2bc42fed7e9f7a31c58a50fd092faf133b0f03ba7d864",
+      "octets": 32602
     },
     {
       "path": "motifs/licences/DEJAVU-PERMISSION.txt",
@@ -264,18 +264,18 @@
     },
     {
       "path": "produits/mm-p-46c8f7161a84def1fb263539cf9be3b6337b29699c1d8fdd95b2cf4f46539802.html",
-      "sha256": "801e45b6dd96ad21252bd3af11d7d405b0dbb54fcf9c636d5f4898884180f862",
-      "octets": 27209
+      "sha256": "4e20ec0ca93ea0d17f1198d38b076765d436f9fb16df2aafec414d53d081a3b8",
+      "octets": 29111
     },
     {
       "path": "produits/mm-p-7ee141d9c55307037884078b7c11f564f24f0f6ff59e7622e9de508588ae157d.html",
-      "sha256": "ec96d5e60e91ca1949f9d0cc58a8aaedbc386e7b3882b1d21df08ca7ee33f28c",
-      "octets": 28384
+      "sha256": "6f53a7f49c265fc1afb2eb61ae2a9ce9bb0bd3f45882e5485fda7da51411c926",
+      "octets": 30230
     },
     {
       "path": "produits/mm-p-946767e8ffc1c6383851affbd61e2416d01b27061f68ffb87f88dc03fdffc0af.html",
-      "sha256": "1a8e85877e9f0509160df2a6c93592ca1f059be8c80269a4c5e9323f931b276b",
-      "octets": 29062
+      "sha256": "bf8021a74c68526a6e0e374723d25b0a82a539b1fa71956b2e03edc08f446d28",
+      "octets": 30881
     },
     {
       "path": "public-identities.mjs",
@@ -284,8 +284,8 @@
     },
     {
       "path": "retours.html",
-      "sha256": "e623755a836547c0c4299ddd47573ff6ac0498f4fc5c8e7ace1d6c72d19e7b84",
-      "octets": 24703
+      "sha256": "34ed42c267ea55a909a06e6a705e68d68340ad64dcb71fd04862f27a2944b734",
+      "octets": 25683
     },
     {
       "path": "robots.txt",
@@ -299,8 +299,8 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "e67e73438e5eb8e42360a1f5606d2c972e456d99e5f1bf7477c11cd65e345076",
-      "octets": 1457
+      "sha256": "d023d841e05c469cf9197ad86b0a003c4817e0d30c7c2e58500f8e0545d61b5f",
+      "octets": 2003
     },
     {
       "path": "style.css",
