@@ -1,6 +1,6 @@
 {
   "format": "boutique-export/1",
-  "dateUTC": "2026-10-29T22:03:11.300774+00:00",
+  "dateUTC": "2026-12-21T07:29:08.702950+00:00",
   "brandSlug": "feerivane",
   "name": "Féérivane",
   "branche": "entreprise/feerivane",
@@ -14,8 +14,8 @@
   "files": [
     {
       "path": "404.html",
-      "sha256": "bf8416e960ab63beb20b0ce6d634ea96f23a142acaadc7f799a1a2dd90c98a4c",
-      "octets": 11406
+      "sha256": "9f96d63ed5d7ecb4b515c8f8b7e46c5f2b3d1471889ee631c78f45119ff2fae9",
+      "octets": 11504
     },
     {
       "path": "app.js",
@@ -24,8 +24,8 @@
     },
     {
       "path": "avis.html",
-      "sha256": "1f95b903c967450d9b005265e0730bcc9202bdb2a5f18cf5e22b1510704499ff",
-      "octets": 13433
+      "sha256": "066d08b0bd3a0ba1b3e81fe62007e7d4a7141ee77a4dd7356dba5c15c63cff27",
+      "octets": 14392
     },
     {
       "path": "brand.json",
@@ -34,8 +34,8 @@
     },
     {
       "path": "catalogue.html",
-      "sha256": "78035ebfcabdbc2b5dc6a673558f19a9aebbf1947e810dbfcc374c6d6f84d335",
-      "octets": 22316
+      "sha256": "56904177fbf7604ec6147882ad5f12b88d85cd2e8d265fdb811993ff26d0f343",
+      "octets": 25162
     },
     {
       "path": "catalogue.json",
@@ -44,33 +44,33 @@
     },
     {
       "path": "conditions.html",
-      "sha256": "26c571b56bb1b9d57ee0a21b34dec962388464c6362d9a8f6add75ab820b486f",
-      "octets": 12279
+      "sha256": "2c4e568e9f34db9ef011bd47fbb0cac9040dc56c051153f1746fe65e2818f808",
+      "octets": 13297
     },
     {
       "path": "confidentialite.html",
-      "sha256": "7297c7ceaaf023c659ec6546460e5b3403410046e3f62bcfe50fc39262147088",
-      "octets": 13545
+      "sha256": "607ca0e21cb60c760b25cc9a44ff308593773669ca3e5a2333e45f10ea9555bf",
+      "octets": 14540
     },
     {
       "path": "contact.html",
-      "sha256": "3ea9c01a690297493b3b5ec8cd3f771b2e0fa9c49fa16e398963bf94322dee1d",
-      "octets": 11863
+      "sha256": "3de072c280ee203d313a901f692bfb80a19bf4766bb1b8ba384029a4d25b07fd",
+      "octets": 12814
     },
     {
       "path": "guide.html",
-      "sha256": "ba90349b0f6f3024fa78662d4d8ff6745052c86e7ae6de0ac01a9264b4572d60",
-      "octets": 11977
+      "sha256": "d69af5c3e5d9f4568673e491025c2eba2284c156bc6a4da3648c8accbb5a92d7",
+      "octets": 13060
     },
     {
       "path": "index.html",
-      "sha256": "28b3e0fbfde44c1f4f0ab2402b35fc7464e588807e46101c97024723d156908c",
-      "octets": 26409
+      "sha256": "4545857eab68d546951d756c42cf7d8e79e05443d928f6d0b1bf4c7ed81fcb11",
+      "octets": 27676
     },
     {
       "path": "livraison.html",
-      "sha256": "01bf92ea8898e5461d7a61da20c67cfb619d621e4534d25060e5a1e2113656cf",
-      "octets": 12028
+      "sha256": "540b6bd8bc8c6878b1ed6287da1ec31db6082aef01b90365250056576c9a0a5b",
+      "octets": 13105
     },
     {
       "path": "media/embleme.svg",
@@ -119,53 +119,53 @@
     },
     {
       "path": "mentions-legales.html",
-      "sha256": "a8d692d6cda51b1f48d429fe347e12bcd08131922f3a679adf2c6a49c5b2c981",
-      "octets": 12456
+      "sha256": "59acd3a94ad8c008e6e7b408e11eae037e282df3413a01cd03d23e54e1565b4e",
+      "octets": 13409
     },
     {
       "path": "produits/feerivane-cj-122125a0-e459-4986-b512-f92c606b99bb.html",
-      "sha256": "1e7be4fb06f80e9c93f847d04b9136c2568e9f9c8f5e1b5f79b4889c6cd78f7b",
-      "octets": 13425
+      "sha256": "8c2d488da8809751181e8f8e21e7ef70419c84b3170015abe15acc5e96520b0a",
+      "octets": 15372
     },
     {
       "path": "produits/feerivane-cj-2084200180513361921.html",
-      "sha256": "fbfaed721fc1e16a59394ca440658175424bec9a2228f17a85a6414fb4e74a08",
-      "octets": 13278
+      "sha256": "7b159a6e5da437243a21f56adaeaf0eae06259274866c27e5f55dcf1305e4ae5",
+      "octets": 15032
     },
     {
       "path": "produits/feerivane-cj-2410220638191619000.html",
-      "sha256": "5ec48ed9a5c7f37719a38402526e4efc04f7b88a6ccf864bb4a80d98b245b225",
-      "octets": 13367
+      "sha256": "b9f8c79a199c0cac99da4d5597ddb915b1feabc70b3f32da51b3b6bb98066b1b",
+      "octets": 15220
     },
     {
       "path": "produits/feerivane-cj-2509061500421605000.html",
-      "sha256": "21319e1b8880a1896069756aa4685e7730af05b85dec5745cfec05b24de5c943",
-      "octets": 13194
+      "sha256": "f012cccddce9d612737c35d668c33dabc7cb99e977d4d763028521d04509ad73",
+      "octets": 14958
     },
     {
       "path": "produits/feerivane-cj-2510081447231625000.html",
-      "sha256": "f6e5ec5cdac659eb1105352b7b8741f22c3d529b29ec2a6952d51f52393e9483",
-      "octets": 13340
+      "sha256": "74d1e0c4095bd0343ca7a8e9b6895798a3e4d58bd50083a112a249c2b81c5c24",
+      "octets": 15106
     },
     {
       "path": "produits/feerivane-cj-2510170651451627900.html",
-      "sha256": "5aa8824475bce6c28a5b23ee6ed976dd1813cf83e1acaa2aa545054dfbdcc9b3",
-      "octets": 13364
+      "sha256": "aba96387a1957c6d57501b6c9308ff3d4725b7d21afed4b0795c1897b89a6b16",
+      "octets": 15261
     },
     {
       "path": "produits/feerivane-cj-2510240632501620300.html",
-      "sha256": "79461f592f8abf229d1351f74842ce37dbe6384c9760f341958bb7ebbf6ae3c3",
-      "octets": 13209
+      "sha256": "a5ba2e87ef2ecceeb104c6edbb4f3b0fffc3bd8f1c2be093ea5bcca8900478da",
+      "octets": 14963
     },
     {
       "path": "produits/feerivane-cj-df6dd0f2-fe0a-4d50-98ff-aa743747cdb8.html",
-      "sha256": "b3546e0b7b67d5207abf4355ce1814dad956e303016ecd42a02a8ca16df87639",
-      "octets": 13372
+      "sha256": "9e88335db8b6f5594c153e2e89a26518527203b9b9fad73f0e36634c56cf315a",
+      "octets": 15258
     },
     {
       "path": "retours.html",
-      "sha256": "7d0178fda4852b1a71d45cd57779e263c8748a3a42ec4c26d704204914b3f1dc",
-      "octets": 12244
+      "sha256": "ef46f8bc79f30937e75278b231fd95e3d5e3304381a62cfe67ebe5d55343d909",
+      "octets": 13245
     },
     {
       "path": "robots.txt",
@@ -174,8 +174,8 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "63d6dbfa2e620d65a63926e26e9f873b0db351466024b7fa8a3e2d5e47122331",
-      "octets": 1600
+      "sha256": "531debfa78f548e20d94efffbed35e4ea72fdb63bcbaccc9abbc374e25db6624",
+      "octets": 2179
     },
     {
       "path": "style.css",
